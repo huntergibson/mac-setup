@@ -1,0 +1,7 @@
+[include]
+  path = /Users/Shared/mac-bootstrap-2/dotfiles/.gitconfig.shared
+
+# Put your identity here or run this script interactively:
+# [user]
+#   name = Your Name
+#   email = you@example.com
